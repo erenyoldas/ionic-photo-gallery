@@ -1,0 +1,7 @@
+{
+  "name": "ionicCapacitorImage",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
